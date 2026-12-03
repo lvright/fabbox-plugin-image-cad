@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "fabbox-image-cad",
+  "name": "图片转 3D/2D",
+  "version": "0.2.0",
+  "description": "图片 → 结构化参数 → 完整六视图/零件图 → 参数化 3D → 反向校核；独立于普通 CAD 转换插件。",
+  "author": "Fabbox",
+  "icon": "scan-eye",
+  "accent": "violet",
+  "category": "CAD",
+  "defaultEnabled": true,
+  "capabilities": [
+    "tools",
+    "client"
+  ],
+  "permissions": {
+    "filesystem": "write",
+    "network": false,
+    "shell": true,
+    "requiresApproval": false
+  },
+  "host": {
+    "entry": "./host/index.js"
+  },
+  "client": {
+    "entry": "./client/index.js"
+  },
+  "configFields": [
+    {
+      "key": "cadConvertRunner",
+      "label": "CAD 转换 runner.py 路径",
+      "type": "text",
+      "default": "",
+      "description": "留空自动查找同目录的 fabbox-cad-convert 插件。"
+    },
+    {
+      "key": "pythonPath",
+      "label": "Python 解释器",
+      "type": "text",
+      "default": "",
+      "description": "需要 cadquery/OCP/ezdxf。"
+    },
+    {
+      "key": "timeoutSeconds",
+      "label": "构建超时",
+      "type": "number",
+      "default": 300,
+      "min": 30,
+      "max": 900,
+      "unit": "秒"
+    }
+  ]
+}

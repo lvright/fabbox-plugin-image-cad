@@ -1,0 +1,22 @@
+{
+  "name": "fabbox-image-cad",
+  "version": "0.2.0",
+  "private": true,
+  "description": "图片转 3D/2D：先把图片分析成结构化参数，生成完整六视图与零件图，再参数化建模并反向校核。",
+  "type": "module",
+  "main": "host/index.js",
+  "exports": {
+    ".": "./host/index.js",
+    "./package.json": "./package.json"
+  },
+  "license": "MIT",
+  "author": "Fabbox",
+  "keywords": [
+    "cad",
+    "image",
+    "reverse-engineering",
+    "step",
+    "dxf",
+    "drawing"
+  ]
+}
